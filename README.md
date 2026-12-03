@@ -69,7 +69,10 @@ Introduction to the core concepts of Claude.<br>
 
 <br><br>
 
-#### 🐧 Azure ML Series (WSL) 
+#### 🐧 Azure ML Series
+<img align="left" src="images/MachineLearning.png" width="180" hspace="20"  alt="ML presentation image">
+<br clear="left">
+
 Introduction to the core concepts of Azure Machine Learning, including workspaces, datasets, experiments, training, and model deployment.
 📦 [GitHub](https://github.com/danielecolon/Azure-ML)
 
