@@ -93,7 +93,7 @@ Introduction to the core concepts of Azure Machine Learning, including workspace
 <b>5. Deploying &amp; Operating Models</b><br>
 📺 <a href="https://www.youtube.com/watch?v=eF1MVbRh1dw">YouTube</a> · 💻 <a href="https://github.com/danielecolon/Azure-ML/blob/main/5-Deploying_n_OperatingModels/Deployment_n_Operations.pdf">Slides</a><br><br>
 <b>6. Team Environment &amp; Enterprise Governance</b><br>
-📺 YouTube (TBD) · 💻 <a href="https://github.com/danielecolon/Azure-ML/blob/main/6-TeamEnvironment_n_EnterpriseGovernance/AzureML_6-Team_Environment_n_Enterprise_Governance.pdf">Slides</a><br><br>
+📺 <a href="https://www.youtube.com/watch?v=iCL5YsGfv6w">YouTube</a> · 💻 <a href="https://github.com/danielecolon/Azure-ML/blob/main/6-TeamEnvironment_n_EnterpriseGovernance/AzureML_6-Team_Environment_n_Enterprise_Governance.pdf">Slides</a><br><br>
 <br><img width="500" height="1">
 </td>
 </tr>
