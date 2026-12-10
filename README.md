@@ -11,7 +11,7 @@
 - Thursday, November 19th From Sensor to Cloud: Building a Real-World IoT Solution with Azure and Raspberry Pi - Cloud NH User Group<br>
   https://www.meetup.com/cloudnh/events/317220050/<br>
 <br>
--->
+
 
 ### Azure Machine Learning Series
 <img src="images/MachineLearning5.png" style="width:45%; height:auto;"> 
@@ -24,7 +24,7 @@
 - Wednesday, December 9th Azure Machine Learning Step 6: Team Environment & Enterprise Governance - Nashua CLOUD .NET User Group<br>
   https://www.meetup.com/nashuaug/events/316193914/<br>
 <br>
-
+-->
 ### kubectl: The Command Line That Drives Kubernetes on Azure
 <img src="images/kubectl.png" style="width:45%; height:auto;"> 
 
